@@ -1,2 +1,0 @@
-GigGoals Website
-GigGoals Logo
